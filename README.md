@@ -2,17 +2,19 @@
 
 <h1>안녕하세요 👋</h1>
 
-<strong>아이디어를 서비스로 만들고, 안정적인 운영까지 설계하는 백엔드 개발자입니다.</strong>
+<strong>기획력과 추진력을 강점으로 가진 개발자, 백지원입니다.</strong>
 
 </div>
+
 
 
 ## Projects
 
 | 프로젝트 | 역할과 내용 | 코드 |
 | --- | --- | --- |
-| **Pick-Px** | 여러 사용자가 동시에 하나의 캔버스를 공유하며 자율적으로 경쟁/협력하는 웹게임입니다. r/place에서 착안하여 게이미피케이션과 커뮤니케이션 기능을 추가했습니다.  PM·백엔드를 맡아 프로젝트를 리드하고, 초당 1500건의 요청을 처리하는 시뮬레이터 동작시에도 안정적인 서버 구조를 고민했습니다.| [Backend](https://github.com/anonymity-developer/Pick-px-backend) · [Frontend](https://github.com/anonymity-developer/pick_px_frontend) |
-| **MAIRRY** | 신혼(예비)부부들의 계약서 및 자금 계획을 관리하는 금융 AI 서비스입니다. (2026 금융 AI 챌린지 출품작) 계약서 관리와 챗봇 파트 구현을 맡아 rag, vector DB 등의 기술을 적용했습니다. | [Repository](https://github.com/anonymity-developer/MAIRRY) |
+| **Pick-Px** | r/place에서 착안해 게이미피케이션과 커뮤니케이션을 결합한 실시간 캔버스 웹게임입니다. 기획·PM·백엔드를 맡아 프로젝트를 리드했습니다. 초당 1,500건의 요청이 발생하는 시뮬레이션 환경에서도 안정적인 처리를 고민했고, 소켓·Redis 기반 통신과 배치 flush·chunk 단위 저장 구조를 설계했습니다. | [Backend](https://github.com/anonymity-developer/Pick-px-backend) · [Frontend](https://github.com/anonymity-developer/pick_px_frontend) |
+| **MAIRRY** | 예비·신혼부부의 계약서와 자금 계획을 관리하는 금융 AI 서비스로, 2026 금융 AI 챌린지 출품작입니다. PM과 계약서·챗봇 개발을 맡아 금융 Tool과 pgvector 기반 RAG 파이프라인을 연결하고, 계약 조항 검색과 근거 기반 답변을 구현했습니다. | [Repository](https://github.com/anonymity-developer/MAIRRY) |
+| **TAG ME** | NFC 미션과 프로필 탐색으로 교육생의 교류를 돕는 웹 서비스입니다. 기획·PM·풀스택 개발을 맡아 참여·운영 흐름을 설계하고, OTP 인증과 미션 완료 트랜잭션, 저장 원본을 검증하는 게임 판정 복구와 순위 처리를 구현했습니다. | [Repository](https://github.com/anonymity-developer/connection_16) |
 
 ## 🛠️ Tech Stacks
 
@@ -44,14 +46,21 @@
 
 ## Experience & Education
 
+- **광운대학교(전자융합공학과)** · 졸업 (2020.03–2024.02)
 - **삼성청년SW·AI아카데미 16기** · 교육 중 (2026.07–현재)
 - **인피니쇼** · IT 개발팀 풀스택 개발 인턴 (2025.10–2026.01)
 - **크래프톤 정글 8기** · 수료 (2025.03–2025.07)
 - **Google 머신러닝 부트캠프 4기** · 수료 (2023.09-2023.11)
 
+## Certifications
+
+- **정보처리기사** · 한국산업인력공단
+- **SQLD(SQL 개발자)** · 한국데이터산업진흥원
+- **워드프로세서** · 대한상공회의소
+
 ## Beyond Code
 
-SSAFY 16기 서울지역대표 · 사무 보조, 행사 운영, 요식업 등 20여 가지 아르바이트 경험
+- SSAFY 16기 서울지역대표 · 광운대학교 50대 총학생회 비상대책위원회 · 사무 보조, 행사 운영, 요식업 등 20여 가지 아르바이트 경험
 
 ## Contact
 
