@@ -12,7 +12,7 @@
 
 | 프로젝트 | 역할과 내용 | 코드 |
 | --- | --- | --- |
-| **Pick-Px** | r/place에서 착안해 게이미피케이션과 커뮤니케이션을 결합한 실시간 캔버스 웹게임입니다. 기획·PM·백엔드를 맡아 프로젝트를 리드했습니다. 초당 1,500건의 요청이 발생하는 시뮬레이션 환경에서도 안정적인 처리를 고민했고, 소켓·Redis 기반 통신과 배치 flush·chunk 단위 저장 구조를 설계했습니다. | [Backend](https://github.com/anonymity-developer/Pick-px-backend) · [Frontend](https://github.com/anonymity-developer/pick_px_frontend) |
+| **Pick-Px** | r/place에서 착안해 게이미피케이션과 커뮤니케이션을 결합한 실시간 캔버스 웹게임입니다. 기획·PM·백엔드를 맡아 프로젝트를 리드했습니다. 초당 1,500건의 요청이 발생하는 시뮬레이션 환경에서도 안정적인 처리를 고민했고, 소켓·Redis 기반 통신과 배치 flush·chunk 단위 저장 구조를 설계했습니다. | [Organization](https://github.com/Pick-px) |
 | **MAIRRY** | 예비·신혼부부의 계약서와 자금 계획을 관리하는 금융 AI 서비스로, 2026 금융 AI 챌린지 출품작입니다. PM과 계약서·챗봇 개발을 맡아 금융 Tool과 pgvector 기반 RAG 파이프라인을 연결하고, 계약 조항 검색과 근거 기반 답변을 구현했습니다. | [Repository](https://github.com/anonymity-developer/MAIRRY) |
 | **TAG ME** | NFC 미션과 프로필 탐색으로 교육생의 교류를 돕는 웹 서비스입니다. 기획·PM·풀스택 개발을 맡아 참여·운영 흐름을 설계하고, OTP 인증과 미션 완료 트랜잭션, 저장 원본을 검증하는 게임 판정 복구와 순위 처리를 구현했습니다. | [Repository](https://github.com/anonymity-developer/connection_16) |
 
